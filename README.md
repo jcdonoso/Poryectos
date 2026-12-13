@@ -49,8 +49,8 @@ proyecto-encuesta/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/jcsnoub-design/encuestaonline.git
-cd encuestaonline
+git clone https://github.com/jcdonoso/Poryectos.git
+cd Poryectos
 ```
 
 ### 2. Configurar las variables de entorno
